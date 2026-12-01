@@ -12,16 +12,13 @@
 
 Occupants:
   type: branch
-  description: Branch containing occupants data.
+  instances: Occupant[1,5]
+  description: Branch containing occupants data. One instance (Occupant1 - Occupant5) exists per occupant.
 
 Occupants.NumOfOccupants:
-  type: rw
+  type: ro
   datatype: uint8
-  description: Number of vehicle occupants
+  instantiate: false
+  description: Number of vehicle occupants.
 
-##include CrashPersonRole/CrashPersonRole.vspec Occupants  <- ersätt med struct array
-
-Occupants.Occupant:
-  type: rw
-  datatype: Types.Occupant[]
-  description: Array where each member contains data for one occupant
+#include CrashPersonRole/CrashPersonRole.vspec Occupants

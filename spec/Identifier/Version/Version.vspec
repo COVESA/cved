@@ -19,7 +19,7 @@ Major:
 Minor:
   datatype: uint32
   type: attribute
-  default: 1
+  default: 3
   description: Minor version.
 
 Patch:
