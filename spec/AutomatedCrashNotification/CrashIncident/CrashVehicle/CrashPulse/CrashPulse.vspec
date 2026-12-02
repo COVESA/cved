@@ -59,3 +59,6 @@ CrashPulse.RolloverIndicator:
   type: rw
   datatype: boolean
   description: "Indicates if the vehicle rolled over. Values: true, false."
+
+#include TimeSeries/TimeSeries.vspec CrashPulse
+

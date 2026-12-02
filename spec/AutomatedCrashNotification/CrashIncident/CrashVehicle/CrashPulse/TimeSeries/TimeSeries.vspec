@@ -1,0 +1,41 @@
+# Copyright (c) 2026 Contributors to COVESA
+#
+# This program and the accompanying materials are made available under the
+# terms of the Mozilla Public License 2.0 which is available at
+# https://www.mozilla.org/en-US/MPL/2.0/
+#
+# SPDX-License-Identifier: MPL-2.0
+
+#
+# This file contains the Time Series data.
+#
+
+TimeSeries:
+  type: branch
+  description: Time series vehicle data
+
+TimeSeries.Speed:
+  datatype: float[]
+  description: Vehicle speed time series.
+  type: actuator
+  unit: km/h
+
+TimeSeries.Acceleration:
+  description: Spatial acceleration. Axis definitions according to ISO 8855.
+  type: branch
+
+TimeSeries.Acceleration.Longitudinal:
+  datatype: float[]
+  description: Vehicle acceleration in X (longitudinal acceleration) time series.
+  type: actuator
+  unit: m/s^2
+
+TimeSeries.AngularVelocity:
+  description: Spatial rotation. Axis definitions according to ISO 8855.
+  type: branch
+
+TimeSeries.AngularVelocity.Roll:
+  datatype: float[]
+  description: Vehicle rotation rate along X (longitudinal) time series.
+  type: actuator
+  unit: degrees/s
