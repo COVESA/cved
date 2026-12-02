@@ -30,4 +30,9 @@ CrashPersonRole.RoleofPersonID:
   datatype: string
   description: Reference identifier linking this crash person role to the associated Person record (corresponds to the RoleOfPersonReference link in the VEDS XML structure).
 
+CrashPersonRole.Claim:
+  type: ro
+  datatype: string
+  description: Verifiable credential for occupant data.
+
 #include Person/Person.vspec CrashPersonRole
