@@ -12,7 +12,7 @@
 
 Domain:
   datatype: string
-  type: attribute
+  type: ro
   default: Emergency.Vehicle.COVESA.CVED.Data
   description: CVED domain attribute.
 

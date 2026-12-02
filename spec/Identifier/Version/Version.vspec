@@ -12,18 +12,18 @@
 
 Major:
   datatype: uint32
-  type: attribute
+  type: ro
   default: 0
   description: Major version.
 
 Minor:
   datatype: uint32
-  type: attribute
+  type: ro
   default: 3
   description: Minor version.
 
 Patch:
   datatype: uint32
-  type: attribute
-  default: 0
+  type: ro
+  default: 1
   description: Patch version.

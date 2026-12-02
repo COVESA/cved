@@ -17,7 +17,7 @@ TimeSeries:
 TimeSeries.Speed:
   datatype: float[]
   description: Vehicle speed time series.
-  type: actuator
+  type: rw
   unit: km/h
 
 TimeSeries.Acceleration:
@@ -27,7 +27,7 @@ TimeSeries.Acceleration:
 TimeSeries.Acceleration.Longitudinal:
   datatype: float[]
   description: Vehicle acceleration in X (longitudinal acceleration) time series.
-  type: actuator
+  type: rw
   unit: m/s^2
 
 TimeSeries.AngularVelocity:
@@ -37,5 +37,5 @@ TimeSeries.AngularVelocity:
 TimeSeries.AngularVelocity.Roll:
   datatype: float[]
   description: Vehicle rotation rate along X (longitudinal) time series.
-  type: actuator
+  type: rw
   unit: degrees/s
