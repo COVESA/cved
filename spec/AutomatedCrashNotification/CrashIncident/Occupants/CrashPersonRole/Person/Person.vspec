@@ -15,43 +15,43 @@ Person:
   description: Branch containing Person data.
 
 Person.PersonFullName:
-  type: ro
+  type: rw
   datatype: string
   description: "Name of the associated person. Format: Text."
 
 Person.DateOfBirth:
-  type: ro
+  type: rw
   datatype: string
   description: "Date of Birth for the Associated Individual expressed as at four-digit year, hyphen, two-digit month, hyphen, two-digit day. Format: yyyy-mm-dd."
 
 Person.Sex:
-  type: ro
+  type: rw
   datatype: string
   allowed: ['M', 'F']
   description: "Indicates the gender identity of the person. Values: M = Male, F = Female."
 
 Person.PrimaryLanguageCategoryCode:
-  type: ro
+  type: rw
   datatype: string
   description: "Primary Language. Values: English, Spanish, French, German, Russian, Japanese, Chinese, Arabic, Italian, Korean, Portuguese, Vietnamese, (Other - Specified as Open Text). Format: Text."
 
 Person.HearingImpairedIndicator:
-  type: ro
+  type: rw
   datatype: boolean
   description: "Indicates whether the person is hearing impaired. Values: true, false."
 
 Person.MobilityImpairedIndicator:
-  type: ro
+  type: rw
   datatype: boolean
   description: "Indicates whether the person is mobility impaired. Values: true, false."
 
 Person.SpeechImpairedIndicator:
-  type: ro
+  type: rw
   datatype: boolean
   description: "Indicates whether the person is speech impaired. Values: true, false."
 
 Person.OtherConditionsText:
-  type: ro
+  type: rw
   datatype: string
   description: "Other condition information that may be of use to responders. Format: Text."
 

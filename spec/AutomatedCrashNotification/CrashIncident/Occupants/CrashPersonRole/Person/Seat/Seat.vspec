@@ -15,32 +15,32 @@ Seat:
   description: Branch containing data on the seat where the occupant is seated.
 
 Seat.Row:
-  type: ro
+  type: rw
   datatype: uint8
   description: The row where the occupant is seated.
 
 Seat.Index:
-  type: ro
+  type: rw
   datatype: uint8
   description: The seat index of the row where the occupant is seated.
 
 Seat.BeltMonitoredIndicator:
-  type: ro
+  type: rw
   datatype: boolean
   description: "Indicates if this seatbelt is being monitored. Values: true, false."
 
 Seat.BeltFastenedIndicator:
-  type: ro
+  type: rw
   datatype: boolean
   description: "Indicates if this seatbelt is fastened. Values: true, false."
 
 Seat.OccupiedIndicator:
-  type: ro
+  type: rw
   datatype: boolean
   description: "Indicates if this seat sensor determines seat is occupied. Values: true, false."
 
 Seat.Weight:
-  type: ro
+  type: rw
   datatype: float
   min: 0
   description: Occupant weight.

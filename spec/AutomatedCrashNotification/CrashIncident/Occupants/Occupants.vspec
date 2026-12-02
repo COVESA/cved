@@ -16,7 +16,7 @@ Occupants:
   description: Branch containing occupants data. One instance (Occupant1 - Occupant5) exists per occupant.
 
 Occupants.NumOfOccupants:
-  type: ro
+  type: rw
   datatype: uint8
   instantiate: false
   description: Number of vehicle occupants.

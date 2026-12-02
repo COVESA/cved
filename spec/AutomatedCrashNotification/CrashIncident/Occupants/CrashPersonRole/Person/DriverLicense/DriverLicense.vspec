@@ -15,11 +15,11 @@ DriverLicense:
   description: Branch containing Driver License data.
 
 DriverLicense.DriverLicenseID:
-  type: ro
+  type: rw
   datatype: string
   description: "Driver License Number. (If applicable) Format: Text."
 
 DriverLicense.DriverLicenseState:
-  type: ro
+  type: rw
   datatype: string
   description: "Driver's License State or Province (If applicable). Format: Text."
