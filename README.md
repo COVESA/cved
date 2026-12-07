@@ -15,6 +15,7 @@ Lawrence Williams - Lidar Saving Lives Public Safety Coalition
 This COVESA project develops a vehicle emergeny dataset.
 The data model used to represent it is the [HIM Data profile](https://covesa.github.io/hierarchical_information_model/#him-data-profile).
 This datamodel uses the vspec syntax to define the CVED tree found in the spec folder.
+The changes between the CVED versions, starting from the VEDS dataset, are described in the [CVED version logbook](CVED_Logbook.md).
 
 ## CVED export
 The vspec format can be exported to other formats using the COVESA [VSS-tools](https://github.com/COVESA/vss-tools) exporter.
